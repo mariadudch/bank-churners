@@ -24,7 +24,7 @@
 | --- | --- |
 | [bank_churners.ipynb](bank_churners.ipynb) | Анализ, девять графиков, рекомендации, ограничения и декларация ИИ |
 | [BankChurners.csv](BankChurners.csv) | Учебная выгрузка из задания курса. Одна строка соответствует одному клиенту |
-| [requirements.txt](requirements (1).txt) | Зависимости для локального запуска |
+| [requirements.txt](requirements.txt) | Зависимости для локального запуска |
 
 ## Запуск в JupyterLab
 
